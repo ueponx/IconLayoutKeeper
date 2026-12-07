@@ -74,4 +74,4 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 処理の中身は、次のブログ記事で解説しています。
 
-* [デスクトップのアイコン位置を保存して元に戻すツールをPowerShellで作ってみた](https://uepon.hatenadiary.com/entry/XXXX/XX/XX/XXXXXX)
+* [デスクトップのアイコン位置を保存して元に戻すツールをPowerShellで作ってみた](https://uepon.hatenadiary.com/entry/2026/12/08/002110)
